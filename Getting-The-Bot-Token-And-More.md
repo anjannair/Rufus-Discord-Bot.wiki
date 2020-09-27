@@ -57,6 +57,8 @@
 
 2. Do not violate Discords terms and conditions as this may get you and your bot banned from Discord.
 
+3. If your token gets leaked or is somehow public just head back to the developer page and `Regenerate` the token.
+
 
 <div align="center">
 <h1>THIS COVERS EVERYTHING IN DETAIL</h1>
