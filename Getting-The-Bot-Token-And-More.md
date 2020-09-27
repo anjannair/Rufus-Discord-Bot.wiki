@@ -51,3 +51,13 @@
 * ### Important: A link is generated at the top. Copy and paste that in a new window. This link invites the bot to the intended server. Select the server and authorize it.
 
 
+**Some stuff to remember:**
+
+1. Your token is yours and unique **do not** under any circumstance share it with others. It should be treated like a password. This even means you should not upload your token, no matter privately or publicly, on GitHub.
+
+2. Do not violate Discords terms and conditions as this may get you and your bot banned from Discord.
+
+
+<div align="center">
+<h1>THIS COVERS EVERYTHING IN DETAIL</h1>
+</div>
