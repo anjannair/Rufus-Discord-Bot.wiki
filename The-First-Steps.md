@@ -50,3 +50,9 @@ After it opens type in `npm install discord.js --save`. This installs the necess
 _Once you install these packages and run them, 2 new things will form `node modules` and `package-lock.json`. These aren't meant to be touched and its best to leave them as it is. Side note: I will recommend not touching `package.json` after it is created too if you don't know what it is._
 
 ## You're all set! Head to the documentation and start learning!!
+
+<div align="right">
+
+<a href="https://github.com/anjannair/Rufus-Discord-Bot/wiki/The-Heroku-Hosting">>>Hosting you bot 24/7</a>
+
+</div>
