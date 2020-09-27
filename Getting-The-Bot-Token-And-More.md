@@ -61,3 +61,9 @@
 <div align="center">
 <h1>THIS COVERS EVERYTHING IN DETAIL</h1>
 </div>
+
+<div align="right">
+
+<a href="https://github.com/anjannair/Rufus-Discord-Bot/wiki/The-First-Steps">>>Starting With Node and npm</a>
+
+</div>
