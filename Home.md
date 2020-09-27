@@ -4,7 +4,7 @@
 
 ## Why I created this page?
 
-Over the few months I developed the bot a lot of doubts were formed and solved by various people including Discord code groups and Stackoverflow (ofcourse). To whoever uses this code and wishes to reuse this, I don't want him to waste his time finding for answers that have been solved.
+Over the few months I developed the bot a lot of doubts were formed and solved by various people including Discord code groups and Stackoverflow (ofcourse). To whoever uses this code and wishes to reuse this, I don't want them to waste their time finding for answers that have been solved.
 
 So here I write a small wiki/ documentation and hope it helped them make their dream bot.
 
