@@ -17,3 +17,9 @@ Making your own bot really gives you a good understanding of a lot of aspects of
 _Side note: All those premium features on those big bots are very easy to code!!_
 
 # Ready to begin your journey?
+
+<div align="right">
+
+<a href="https://github.com/anjannair/Rufus-Discord-Bot/wiki/Getting-The-Bot-Token-And-More">>>Getting The Bot Token</a>
+
+</div>
