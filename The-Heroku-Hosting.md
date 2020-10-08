@@ -124,3 +124,9 @@ _Psst: You can create more than one account on Heroku if you have 2 mails and li
 
 
 **End note: You can put your Heroku app (the bot in this case) on maintenance mode if you aren't using it. It saves your hours per month.**
+
+<div align="right">
+
+<a href="https://github.com/anjannair/Rufus-Discord-Bot/wiki/Using-A-Database-With-Heroku-And-More-(Memcache)">>>Working with Memcache database</a>
+
+</div>
